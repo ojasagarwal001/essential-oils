@@ -1,0 +1,20 @@
+{
+  "name": "india-essential-oils",
+  "version": "1.0.0",
+  "private": true,
+  "description": "India Essential Oils — Standalone Zero-Server Static Architecture",
+  "scripts": {
+    "build": "node scripts/generate_all_pages.js",
+    "test": "node scripts/run_verification_audit.js",
+    "serve": "npx serve -l 3000 .",
+    "generate:labels": "npx tsx scripts/image-pipeline/generate_all_labels.ts",
+    "generate:bottles": "python3 scripts/image-pipeline/composite_all_bottles.py"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "serve": "^14.2.6",
+    "sharp": "^0.33.5",
+    "tsx": "^4.19.0",
+    "typescript": "^5"
+  }
+}
